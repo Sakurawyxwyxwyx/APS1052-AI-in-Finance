@@ -1,0 +1,10 @@
+We wrote 
+logistic_ManualCV_MonteCarloPermutationTest_PROFITFACTOR_FEATURESEL.py and RIDGE_ManualCV_MonteCarloPermutationTest_PROFITFACTOR_FEATURESEL.py 
+to show you
+how to use Python to select features with Timothy Master's Monte Carlo PermutationTest
+and simultaneously, select the best regularization parameters for the models.
+ 
+Run the files with with NREPS=5 and see for yourself how long they run.
+
+This is why we recommend using TimothyMaster's SCREEN.EXE (which is programmed in C)
+to select features using the Monte Carlo Permutation Test instead.

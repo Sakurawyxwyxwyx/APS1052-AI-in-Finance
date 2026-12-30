@@ -1,0 +1,16 @@
+[
+  "logistic_ManualCV_MonteCarloPermutationTest_PROFITFACTOR_FEATURESEL.py: replaced 2 Windows Results path(s)",
+  "RIDGE_ManualCV_MonteCarloPermutationTest_PROFITFACTOR_FEATURESEL.py: replaced 2 Windows Results path(s)",
+  "ridge_ManualCV_MonteCarloPermutationTest_PROFITFACTOR.py: replaced 2 Windows Results path(s)",
+  "ridge_ManualCV_PROFITFACTOR.py: replaced 2 Windows Results path(s)",
+  "logistic_ManualCV_PROFITFACTOR.py: replaced 2 Windows Results path(s)",
+  "logistic_ManualCV_MonteCarloPermutationTest_PROFITFACTOR.py: replaced 2 Windows Results path(s)",
+  "logistic_svd_WRC_incomplete.py: replaced 5 Windows Results path(s)",
+  "logistic_pca_WRC_incomplete.py: replaced 5 Windows Results path(s)",
+  "logistic_pca_denoise_WRC_incomplete.py: replaced 4 Windows Results path(s)",
+  "logistic_svc_selperc_nestedcv_incomplete.py: replaced 5 Windows Results path(s)",
+  "mixed_naive_bayes.py: sanitized machine-specific path text",
+  "RegressionChannelSimple.py: replaced 1 Windows Results path(s)",
+  "RegressionChannelSimple.py: replaced 1 Windows Results path(s)",
+  "moving_average_crossover_simple_incomplete.py: replaced 1 Windows Results path(s)"
+]

@@ -1,0 +1,5 @@
+Target encoding of hour and day did not improve the metric used to select the model. With the same parameter grid, seeds, and time-series folds, the search selected a random forest with 600 trees and wavelet scale 0.1 in both experiments. The RSI/ADX period changed from 10 without encoding to 5 with encoding. Mean cross-validated F1 macro fell from 0.4029 to 0.3944.
+
+On the single 2,000-bar test window, classification accuracy rose from 0.4205 to 0.4245. That is a change in how often the predicted class matched the label. Trading performance on the same window did not move in one direction. Test CAGR rose from 0.302742 to 0.308758 and the Sharpe ratio from 2.93014 to 2.98061, while the maximum drawdown deepened from -0.0373309 to -0.0513882. The White Reality Check p-value was 0.0018 without encoding and 0.0012 with encoding. Both are small on this sample; the smaller value is not evidence that encoding caused a better trading rule.
+
+Because the selected period also changed, and only one test window was observed, these differences do not establish that target encoding itself improved or worsened prediction or trading.

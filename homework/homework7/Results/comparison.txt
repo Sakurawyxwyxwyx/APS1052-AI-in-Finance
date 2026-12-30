@@ -1,0 +1,81 @@
+Comparison of LinearSVC, mixed naive Bayes, and NuSVC
+on the prescribed USDCAD H3 test window (rows 10000:12000).
+Figures below are taken from each model's outputfile.txt and
+from the rank-1 row of its results CSV. No model was rerun.
+
+Selected settings
+  LinearSVC: RSI/ADX timeperiod 5, C = 0.007196856730011528.
+  Mixed naive Bayes: RSI/ADX timeperiod 15.
+  NuSVC: RSI/ADX timeperiod 5, nu = 0.7.
+The cross-validation score printed by each script is 100 times
+the mean TimeSeriesSplit F1 macro. The CSV mean_test_score is
+that F1 macro on the unit scale.
+
+                          LinearSVC    Bayes     NuSVC
+  CV F1 macro (printed)      42.17      39.98     41.33
+  CV F1 macro (CSV)        0.421732   0.399823  0.413346
+  Train F1 macro           0.450278      --     0.638270
+  Test F1 macro            0.389529      --     0.359813
+  Test accuracy              0.4045     0.399     0.3845
+  Test CAGR                 0.325845   0.165897  0.184025
+  Test Sharpe               3.12273    1.71749   1.88579
+  Test maximum drawdown    -0.0384823 -0.0385162 -0.0685027
+  WRC p-value                0.0012     0.0496     0.0362
+
+The Bayesian outputfile.txt and results_mnb.csv do not report
+a train or test F1 macro for the held-out window. Those cells
+are left blank. The Bayesian CSV score 0.399823 is the
+cross-validation F1 macro, not the test-set F1.
+
+On the held-out window, LinearSVC has the highest test F1
+among the two models that report it, and the highest test
+accuracy, CAGR, and Sharpe of the three. Its maximum
+drawdown (-0.0384823) is nearly the same as the Bayesian
+drawdown (-0.0385162) and smaller than the NuSVC drawdown
+(-0.0685027). NuSVC is second on test CAGR and Sharpe.
+The Bayesian model is last on test CAGR and Sharpe and has
+the lowest cross-validation F1 macro.
+
+NuSVC train and test performance
+The NuSVC training F1 macro is 0.638270, while the test F1
+macro is 0.359813. Its cross-validation mean training score
+is 0.645663 against a mean validation score of 0.413346.
+The same run reports an in-sample CAGR of 2.21595 and an
+in-sample Sharpe ratio of 17.386, against an out-of-sample
+CAGR of 0.184025 and Sharpe ratio of 1.88579. This train-test
+gap is consistent with a fit that tracks the training window
+more closely than the later test window, and it is a possible
+sign of overfitting. The gap does not by itself establish
+the cause. For reference, LinearSVC shows a smaller F1 gap
+(train 0.450278, test 0.389529), and its out-of-sample Sharpe
+ratio is higher than its in-sample Sharpe ratio.
+
+NuSVC SHAP
+SHAP was computed for the NuSVC up-class decision score.
+The printed values are mean absolute SHAP contributions of
+the transformed features in the explained sample. The largest
+are num__OC (0.084814), num__ret8 (0.080223), num__RANGE
+(0.080072), cat__hour_15 (0.079650), and cat__hour_6
+(0.071047). These quantities describe how the fitted model
+used those columns when forming the up-class score. They are
+not estimates of a causal effect on returns.
+
+White Reality Check
+The p-values are 0.0012 (LinearSVC), 0.0362 (NuSVC), and
+0.0496 (mixed naive Bayes). All three models yield White
+Reality Check p-values below 0.05 under the implemented
+testing procedure. These results provide evidence against
+the corresponding null hypotheses, subject to the assumptions
+of the test and the limitations of the evaluation period.
+A smaller p-value is stronger evidence against the null on
+this test sample.
+It is not a probability that the rule will be profitable in
+the future.
+
+Conclusion
+On the prescribed out-of-sample test period, LinearSVC is
+the best of the three runs. It leads on test accuracy, test
+CAGR, and test Sharpe, has a slightly smaller maximum
+drawdown than the Bayesian model, and has the strongest
+White Reality Check result.
+Where test F1 macro is available, LinearSVC also leads NuSVC.

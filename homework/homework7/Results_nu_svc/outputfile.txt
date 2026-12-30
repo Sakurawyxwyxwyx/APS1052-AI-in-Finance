@@ -1,0 +1,83 @@
+<OPEN>     float64
+<HIGH>     float64
+<LOW>      float64
+<CLOSE>    float64
+ret1       float64
+ret2       float64
+ret3       float64
+ret4       float64
+ret5       float64
+ret6       float64
+ret7       float64
+ret8       float64
+ret9       float64
+ret10      float64
+ret11      float64
+ret12      float64
+ret13      float64
+ret14      float64
+hour         int32
+day          int32
+RSI        float64
+SMA        float64
+Corr       float64
+SAR        float64
+ADX        float64
+OO         float64
+OC         float64
+RANGE      float64
+DSMA       float64
+DSAR       float64
+VOL        float64
+dtype: object
+Best parameters : {'t__rsiadx__kw_args': {'timeperiod': 5}, 'svc__nu': np.float64(0.7000000000000001)}
+Best cross-validation score : 41.33
+In-sample: CAGR=2.21595 Sharpe ratio=17.386 maxDD=-0.0129602 maxDDD=70 Calmar ratio=170.981
+
+train_f1_macro=0.638270 test_f1_macro=0.359813
+Out-of-sample: CAGR=0.184025 Sharpe ratio=1.88579 maxDD=-0.0685027 maxDDD=376 Calmar ratio=2.68639  phi_k_corr=0.110817 phi_k_p_val=0.083598  accuracy_score=0.3845
+
+Ljung-Box test p-value 0.015586718837483832
+average return 0.000083
+[-8.84665757e-05  9.15281817e-05]
+Reject Ho = The population distribution of rule returns has an expected value of zero or less (because p_value is small enough)
+p_value:
+0.03620000000000001
+SHAP feature importance (mean |SHAP value|, up class):
+num__OC         0.084814
+num__ret8       0.080223
+num__RANGE      0.080072
+cat__hour_15    0.079650
+cat__hour_6     0.071047
+num__ret1       0.070025
+cat__hour_9     0.058308
+num__VOL        0.055218
+num__ret5       0.055016
+num__ret9       0.053847
+num__ADX        0.052304
+num__OO         0.045347
+num__ret6       0.045249
+num__ret10      0.043530
+num__ret14      0.043164
+num__ret2       0.040123
+num__Corr       0.039557
+num__DSMA       0.038275
+cat__hour_0     0.037754
+num__RSI        0.035372
+cat__hour_3     0.033927
+num__ret13      0.033361
+cat__hour_12    0.029710
+num__ret4       0.028984
+num__DSAR       0.028360
+num__ret7       0.027127
+num__ret3       0.026855
+cat__hour_21    0.026518
+cat__day_2      0.019737
+num__ret11      0.019642
+cat__hour_18    0.018516
+cat__day_1      0.011830
+num__ret12      0.011147
+cat__day_3      0.009779
+cat__day_0      0.008430
+cat__day_4      0.007907
+dtype: float64

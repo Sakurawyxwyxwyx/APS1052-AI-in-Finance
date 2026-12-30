@@ -1,0 +1,298 @@
+absl-py==2.4.0
+accelerate==1.13.0
+addict==2.4.0
+annotated-doc==0.0.4
+annotated-types==0.7.0
+antlr4-python3-runtime @ file:///croot/antlr4-python3-runtime_1700663148844/work
+anyio==4.13.0
+appdirs==1.4.4
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+arrow==1.4.0
+asttokens==3.0.1
+async-lru==2.3.0
+attrs==26.1.0
+av==17.0.1
+babel==2.18.0
+beautifulsoup4==4.14.3
+bidict==0.23.1
+bleach==6.3.0
+blinker==1.9.0
+brotlicffi @ file:///home/task_176496125431831/conda-bld/brotlicffi_1764961387175/work
+cachetools==7.1.1
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1781719850827/work/certifi
+cffi @ file:///home/task_176183215827778/conda-bld/cffi_1761832774246/work
+charset-normalizer @ file:///home/task_176174482135433/conda-bld/charset-normalizer_1761744871447/work
+click==8.3.3
+colorlog==6.10.1
+comet_ml==3.57.4
+comm==0.2.3
+ConfigArgParse==1.7.5
+configobj==5.0.9
+contourpy==1.3.2
+cryptography==48.0.0
+cuda-pathfinder==1.5.4
+cycler==0.12.1
+dash==4.1.0
+debugpy==1.8.20
+decompyle3==3.9.3
+decorator==5.2.1
+defusedxml==0.7.1
+descartes==1.1.0
+dill==0.4.1
+distro==1.9.0
+docstring_parser==0.18.0
+dulwich==0.25.2
+einops==0.8.2
+embreex==2.17.7.post7
+everett==3.1.0
+exceptiongroup==1.3.1
+executing==2.2.1
+fastjsonschema==2.21.2
+filelock @ file:///home/task_176943957887863/croot/filelock_1769440496799/work
+fire==0.7.1
+Flask==3.1.3
+fonttools==4.62.1
+fpsample==1.0.2
+fqdn==1.5.1
+fsspec==2026.3.0
+ftfy==6.1.1
+fvcore @ file:///data/yingxuan/drivestudio/1/fvcore-0.1.5.post20221221.tar.gz#sha256=f2fb0bb90572ae651c11c78e20493ed19b2240550a7e4bbb2d6de87bdd037860
+gdown==6.0.0
+gitdb==4.0.12
+GitPython==3.1.47
+gmpy2 @ file:///home/task_176474799466805/conda-bld/gmpy2_1764748040727/work
+grpcio==1.80.0
+gsplat==1.3.0
+h11==0.16.0
+h5py==3.16.0
+hf-xet==1.4.3
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.12.0
+hydra-core==1.3.2
+idna @ file:///home/task_176191177045451/conda-bld/idna_1761911980742/work
+ImageIO==2.37.3
+imageio-ffmpeg==0.6.0
+importlib_metadata==9.0.0
+importlib_resources==7.1.0
+iopath @ file:///data/yingxuan/drivestudio/1/iopath-0.1.10.tar.gz#sha256=3311c16a4d9137223e20f141655759933e1eda24f8bff166af834af3c645ef01
+ipykernel==7.2.0
+ipython==8.39.0
+ipywidgets==8.1.8
+isoduration==20.11.0
+itsdangerous==2.2.0
+jaxtyping==0.3.7
+jedi==0.19.2
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+jiter==0.16.0
+joblib @ file:///home/conda/feedstock_root/build_artifacts/joblib_1765794027227/work
+json5==0.14.0
+jsonpointer==3.1.1
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+jupyter-events==0.12.1
+jupyter-lsp==2.3.1
+jupyter_client==8.8.0
+jupyter_core==5.9.1
+jupyter_server==2.18.2
+jupyter_server_terminals==0.5.4
+jupyterlab==4.5.7
+jupyterlab_pygments==0.3.0
+jupyterlab_server==2.28.0
+jupyterlab_widgets==3.0.16
+kiwisolver==1.5.0
+kornia==0.8.2
+kornia_rs==0.1.10
+lark==1.3.1
+lazy-loader==0.5
+lightning-utilities==0.15.3
+lxml==6.1.0
+manifold3d==3.4.1
+mapbox_earcut==2.0.0
+Markdown==3.10.2
+markdown-it-py==4.0.0
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.8
+matplotlib-inline==0.2.1
+mdurl==0.1.2
+mediapy==1.2.6
+mistune==3.2.1
+mkl-service==2.5.2
+mkl_fft @ file:///home/task_176159252575002/conda-bld/mkl_fft_1761592901585/work
+mkl_random @ file:///home/task_176159293813909/conda-bld/mkl_random_1761592952512/work
+mpmath @ file:///croot/mpmath_1690848262763/work
+msgpack==1.1.2
+msgpack-numpy==0.4.8
+msgspec==0.21.1
+multiprocess==0.70.19
+narwhals==2.20.0
+nbclient==0.10.4
+nbconvert==7.17.1
+nbformat==5.10.4
+nerfacc==0.5.2
+nerfstudio==1.1.5
+nerfview==0.1.3
+nest-asyncio==1.6.0
+networkx @ file:///croot/networkx_1737039604450/work
+ninja==1.13.0
+nodeenv==1.10.0
+notebook_shim==0.2.4
+numpy @ file:///croot/numpy_and_numpy_base_1755590845055/work/dist/numpy-1.26.4-cp310-cp310-linux_x86_64.whl#sha256=3882a2b59005d59b899f35d3c83d1ce9c845ed2d6f1febec940af2f9dab1134d
+nuscenes-devkit==1.2.0
+# Editable install with no version control (nvdiffrast==0.4.0)
+-e /data/yingxuan/packages/nvdiffrast-main
+nvidia-cublas==13.1.0.3
+nvidia-cuda-cupti==13.0.85
+nvidia-cuda-nvrtc==13.0.88
+nvidia-cuda-runtime==13.0.96
+nvidia-cufft==12.0.0.61
+nvidia-cufile==1.15.1.6
+nvidia-curand==10.4.0.35
+nvidia-cusolver==12.0.4.66
+nvidia-cusparse==12.6.3.3
+nvidia-nvjitlink==13.0.88
+nvidia-nvtx==13.0.85
+omegaconf==2.3.0
+open3d==0.19.0
+open_clip_torch==3.3.0
+openai==2.45.0
+opencv-python-headless==4.10.0.84
+overrides==7.7.0
+packaging==26.0
+pandas==2.3.3
+pandocfilters==1.5.1
+parameterized==0.9.0
+parso==0.8.6
+pathos==0.3.5
+patsy @ file:///data/yingxuan/APS1052/patsy-1.0.3-py2.py3-none-any.whl#sha256=d3dbebe8fd5f46e29912d030b63c6268647b59bf788a99e2af28a30234cf357c
+pexpect==4.9.0
+phik @ file:///data/yingxuan/APS1052/phik-0.12.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=bb9a4f9f8ecb0211510e9b9edf1175b66407b66be7bc2df9425a7a89f645c14d
+pillow @ file:///home/task_177247536673546/croot/pillow_1772475408094/work
+platformdirs==4.9.6
+plotly==6.7.0
+plyfile==1.1.3
+portalocker==3.2.0
+pox==0.3.7
+ppft==1.7.8
+prometheus_client==0.25.0
+prompt_toolkit==3.0.52
+protobuf==3.20.3
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.3
+pybind11==3.0.4
+pycocotools==2.0.11
+pycollada==0.9.3
+pycparser @ file:///home/task_177495969016250/croot/pycparser_1774959730411/work
+pydantic==2.13.3
+pydantic_core==2.46.3
+Pygments==2.20.0
+pyliblzfse==0.4.1
+pymeshlab==2025.7.post1
+pyngrok==8.1.2
+pyparsing==3.3.2
+pyquaternion==0.9.9
+PySocks @ file:///home/task_176175228103966/conda-bld/pysocks_1761753009555/work
+python-box==6.1.0
+python-dateutil==2.9.0.post0
+python-engineio==4.13.1
+python-json-logger==4.1.0
+python-socketio==5.16.1
+pytorch-msssim==1.0.0
+pytorch3d @ file:///data/yingxuan/drivestudio/1/pytorch3d-0.7.8-cp310-cp310-linux_x86_64.whl#sha256=8ae9f1d5838ed39d4b72be8437afcffa2093a8ba3f4e22a90032855ad59ac4d8
+pytz==2026.1.post1
+PyYAML @ file:///home/task_176346546342115/conda-bld/pyyaml_1763465494987/work
+pyzmq==27.1.0
+rawpy==0.27.0
+referencing==0.37.0
+regex==2026.4.4
+requests @ file:///home/task_177506598436692/croot/requests_1775066074113/work
+requests-toolbelt==1.0.0
+retrying==1.4.2
+rfc3339-validator==0.1.4
+rfc3986-validator==0.1.1
+rfc3987-syntax==1.1.0
+rich==14.3.4
+rpds-py==0.30.0
+rtree==1.4.1
+safetensors==0.7.0
+sam2==1.1.0
+# Editable install with no version control (sam3==0.1.0)
+-e /data/yingxuan/packages/sam3
+scikit-image==0.25.2
+scikit-learn @ file:///home/conda/feedstock_root/build_artifacts/scikit-learn_1757406028569/work/dist/scikit_learn-1.7.2-cp310-cp310-linux_x86_64.whl#sha256=99a77396a4a114bf2c78e28c7d64a1857e925ecddb5323510bd54dacb35307ce
+scikit-sparse @ file:///home/conda/feedstock_root/build_artifacts/scikit-sparse_1717676414874/work
+scipy @ file:///home/task_177627750685798/croot/scipy_1776277546737/work/dist/scipy-1.15.3-cp310-cp310-linux_x86_64.whl#sha256=7b2aac7107989ccfc45554ee68822a9bf970562f95275bc51d8febc0a341a335
+seaborn @ file:///data/yingxuan/APS1052/seaborn-0.13.2-py3-none-any.whl#sha256=636f8336facf092165e27924f223d3c62ca560b1f2bb5dff7ab7fad265361987
+segment-anything==1.0
+semantic-version==2.10.0
+Send2Trash==2.1.0
+sentry-sdk==2.58.0
+shapely==2.0.7
+shellingham==1.5.4
+simple-websocket==1.1.0
+simplejson==4.1.1
+six==1.17.0
+smmap==5.0.3
+sniffio==1.3.1
+soupsieve==2.8.3
+spark-parser==1.9.0
+splines==0.3.0
+stack-data==0.6.3
+statsmodels @ file:///data/yingxuan/APS1052/statsmodels-0.14.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=631bb52159117c5da42ba94bd94859276b68cab25dc4cac86475bc24671143bc
+svg.path==7.0
+sympy @ file:///home/task_176476278707978/conda-bld/sympy_1764762918518/work
+TA-Lib @ file:///data/yingxuan/APS1052/ta_lib-0.8.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl#sha256=a5e74ef6902087cce7005ad2c732407435ec0fb0ef9f68889e2012c7fdb394e2
+tabulate==0.10.0
+tensorboard==2.20.0
+tensorboard-data-server==0.7.2
+tensorly==0.9.0
+termcolor==3.3.0
+terminado==0.18.1
+threadpoolctl @ file:///home/conda/feedstock_root/build_artifacts/threadpoolctl_1741878222898/work
+tifffile==2025.5.10
+timm==1.0.27
+tinycss2==1.4.0
+tokenizers==0.22.2
+tomli==2.4.1
+torch==2.4.1
+torch_fidelity==0.4.0
+torchaudio==2.4.1
+torchmetrics==1.9.0
+torchvision==0.19.1
+tornado==6.5.5
+tqdm==4.67.3
+traitlets==5.14.3
+transformers==5.6.2
+trimesh==4.11.5
+triton==3.0.0
+typeguard==4.5.1
+typer==0.25.0
+typing-inspection==0.4.2
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tyro==1.0.13
+tzdata==2026.1
+uri-template==1.3.0
+urllib3 @ file:///home/task_176781015826610/croot/urllib3_1767810263778/work
+vhacdx==0.0.10
+viser==0.2.7
+wadler_lindig==0.1.7
+wandb==0.25.0
+wcwidth==0.6.0
+webcolors==25.10.0
+webencodings==0.5.1
+websocket-client==1.9.0
+websockets==16.0
+Werkzeug==3.1.8
+widgetsnbextension==4.0.15
+wrapt==2.1.2
+wsproto==1.3.2
+wurlitzer==3.1.1
+xatlas==0.0.11
+xdis==6.1.8
+xxhash==3.6.0
+yacs==0.1.8
+yourdfpy==0.0.60
+zipp==3.23.1
+zstandard==0.25.0

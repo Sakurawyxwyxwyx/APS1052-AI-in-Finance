@@ -1,0 +1,83 @@
+ret1     float64
+ret2     float64
+ret3     float64
+ret4     float64
+ret11    float64
+ret14    float64
+hour       int64
+day        int64
+dtype: object
+KNeighborsClassifier(n_neighbors=3)
+model score: 0.514
+SVC(C=0.025, probability=True, random_state=1)
+model score: 0.520
+NuSVC(probability=True, random_state=1)
+model score: 0.507
+DecisionTreeClassifier(random_state=1)
+model score: 0.497
+RandomForestClassifier(random_state=1)
+model score: 0.522
+AdaBoostClassifier(random_state=1)
+model score: 0.544
+GradientBoostingClassifier(random_state=1)
+model score: 0.543
+for mixedNB
+model score: 0.559
+
+#####MODEL COMPARISON WITH GRID SEARCH#####
+KNeighborsClassifier n_neighbors grid: [3, 5, 11, 25, 51, 101, 201] best: 101
+validation score: 0.532  model score: 0.552
+SVC C grid: [0.001, 0.025, 0.1, 1, 10, 100] best: 1
+validation score: 0.530  model score: 0.540
+NuSVC nu grid: [0.1, 0.3, 0.5, 0.7, 0.9, 0.95, 0.98] best: 0.9
+validation score: 0.534  model score: 0.536
+DecisionTreeClassifier max_depth grid: [2, 3, 5, 8, 12, None] best: 5
+validation score: 0.513  model score: 0.532
+RandomForestClassifier max_depth grid: [3, 5, 8, 12, None] best: 5
+validation score: 0.516  model score: 0.549
+AdaBoostClassifier n_estimators grid: [10, 25, 50, 100, 200, 400, 800] best: 200
+validation score: 0.517  model score: 0.548
+GradientBoostingClassifier n_estimators grid: [25, 50, 100, 200] best: 100
+validation score: 0.521  model score: 0.543
+MixedNBClassifier var_smoothing grid: [1e-09, 1e-06, 0.001, 0.01, 0.1, 1, 3, 10, 100] best: 3
+validation score: 0.535  model score: 0.551
+
+Tuned parameter and grid per model:
+                                parameter                                             grid  untuned value  best value
+model                                                                                                                
+KNeighborsClassifier          n_neighbors                     [3, 5, 11, 25, 51, 101, 201]   3.000000e+00       101.0
+SVC                                     C                  [0.001, 0.025, 0.1, 1, 10, 100]   2.500000e-02         1.0
+NuSVC                                  nu            [0.1, 0.3, 0.5, 0.7, 0.9, 0.95, 0.98]   5.000000e-01         0.9
+DecisionTreeClassifier          max_depth                           [2, 3, 5, 8, 12, None]            NaN         5.0
+RandomForestClassifier          max_depth                              [3, 5, 8, 12, None]            NaN         5.0
+AdaBoostClassifier           n_estimators                 [10, 25, 50, 100, 200, 400, 800]   5.000000e+01       200.0
+GradientBoostingClassifier   n_estimators                               [25, 50, 100, 200]   1.000000e+02       100.0
+MixedNBClassifier           var_smoothing  [1e-09, 1e-06, 0.001, 0.01, 0.1, 1, 3, 10, 100]   1.000000e-09         3.0
+
+Test accuracy (rows 10000-11999) without and with tuning:
+                            validation acc  test acc untuned  test acc tuned  tuned - untuned
+model                                                                                        
+KNeighborsClassifier                 0.532             0.514           0.552            0.038
+SVC                                  0.530             0.520           0.540            0.020
+NuSVC                                0.534             0.507           0.536            0.029
+DecisionTreeClassifier               0.513             0.497           0.532            0.035
+RandomForestClassifier               0.516             0.522           0.549            0.027
+AdaBoostClassifier                   0.517             0.544           0.548            0.004
+GradientBoostingClassifier           0.521             0.543           0.543            0.000
+MixedNBClassifier                    0.535             0.559           0.551           -0.008
+
+Comparison of untuned and tuned test accuracy on the same 2000 test bars.
+The approximate standard error of an accuracy near one half is sqrt(0.5*0.5/2000) = 0.011.
+A difference is described as larger than this yardstick only when its absolute value exceeds 0.011. The yardstick is not a formal test, and a larger difference on this one window does not by itself show that tuning caused the change.
+KNeighborsClassifier: tuned minus untuned = +0.038 (higher), larger than the 0.011 yardstick.
+SVC: tuned minus untuned = +0.020 (higher), larger than the 0.011 yardstick.
+NuSVC: tuned minus untuned = +0.029 (higher), larger than the 0.011 yardstick.
+DecisionTreeClassifier: tuned minus untuned = +0.035 (higher), larger than the 0.011 yardstick.
+RandomForestClassifier: tuned minus untuned = +0.027 (higher), larger than the 0.011 yardstick.
+AdaBoostClassifier: tuned minus untuned = +0.004 (higher), within the 0.011 yardstick.
+GradientBoostingClassifier: tuned minus untuned = +0.000 (unchanged), within the 0.011 yardstick.
+MixedNBClassifier: tuned minus untuned = -0.008 (lower), within the 0.011 yardstick.
+5 of 8 models move by more than the 0.011 yardstick.
+Highest untuned test accuracy: MixedNBClassifier (0.559). Highest tuned test accuracy: KNeighborsClassifier (0.552).
+No selected value is at either end of its grid.
+The tuned test accuracies span 0.020. Ranks closer together than 0.011 are hard to separate on this test window.

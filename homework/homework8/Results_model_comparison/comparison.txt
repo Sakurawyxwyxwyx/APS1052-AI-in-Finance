@@ -1,0 +1,15 @@
+Comparison of untuned and tuned test accuracy on the same 2000 test bars.
+The approximate standard error of an accuracy near one half is sqrt(0.5*0.5/2000) = 0.011.
+A difference is described as larger than this yardstick only when its absolute value exceeds 0.011. The yardstick is not a formal test, and a larger difference on this one window does not by itself show that tuning caused the change.
+KNeighborsClassifier: tuned minus untuned = +0.038 (higher), larger than the 0.011 yardstick.
+SVC: tuned minus untuned = +0.020 (higher), larger than the 0.011 yardstick.
+NuSVC: tuned minus untuned = +0.029 (higher), larger than the 0.011 yardstick.
+DecisionTreeClassifier: tuned minus untuned = +0.035 (higher), larger than the 0.011 yardstick.
+RandomForestClassifier: tuned minus untuned = +0.027 (higher), larger than the 0.011 yardstick.
+AdaBoostClassifier: tuned minus untuned = +0.004 (higher), within the 0.011 yardstick.
+GradientBoostingClassifier: tuned minus untuned = +0.000 (unchanged), within the 0.011 yardstick.
+MixedNBClassifier: tuned minus untuned = -0.008 (lower), within the 0.011 yardstick.
+5 of 8 models move by more than the 0.011 yardstick.
+Highest untuned test accuracy: MixedNBClassifier (0.559). Highest tuned test accuracy: KNeighborsClassifier (0.552).
+No selected value is at either end of its grid.
+The tuned test accuracies span 0.020. Ranks closer together than 0.011 are hard to separate on this test window.

@@ -1,0 +1,66 @@
+<OPEN>     float64
+<HIGH>     float64
+<LOW>      float64
+<CLOSE>    float64
+ret1       float64
+ret2       float64
+ret3       float64
+ret4       float64
+ret5       float64
+ret6       float64
+ret7       float64
+ret8       float64
+ret9       float64
+ret10      float64
+ret11      float64
+ret12      float64
+ret13      float64
+ret14      float64
+hour         int64
+day          int64
+RSI        float64
+Corr       float64
+ADX        float64
+DSMA       float64
+DSAR       float64
+OC         float64
+VOL        float64
+dtype: object
+USE_TARGET_ENCODING = True
+Best parameters : {'t4__rsiadx__kw_args': {'timeperiod': 5}, 't3__wav__kw_args': {'scale': 0.1}, 'rfc__n_estimators': 600}
+Best cross-validation score : 39.44
+Feature importances (rank, name, importance):
+   feature_name  importance
+0           VOL    0.054605
+1          ret1    0.051894
+2            OC    0.051541
+3          ret2    0.049246
+4           ADX    0.046953
+5          Corr    0.046595
+6          ret3    0.045951
+7          DSAR    0.045207
+8          ret4    0.044677
+9          ret5    0.043791
+10          RSI    0.042943
+11         ret6    0.042796
+12         ret9    0.042328
+13        ret14    0.042327
+14         ret8    0.042060
+15        ret10    0.041986
+16         ret7    0.041862
+17        ret12    0.041827
+18        ret11    0.041521
+19        ret13    0.041435
+20         DSMA    0.039584
+21         hour    0.038647
+22          day    0.020226
+In-sample: CAGR=6.55188 Sharpe ratio=35.8914 maxDD=-0.00100806 maxDDD=8 Calmar ratio=6499.47
+
+Out-of-sample: CAGR=0.308758 Sharpe ratio=2.98061 maxDD=-0.0513882 maxDDD=380 Calmar ratio=6.00834  phi_k_corr=0.226339 phi_k_p_val=5.60966e-05  accuracy_score=0.4245
+
+Ljung-Box test p-value 4.3007835920045174e-21
+average return 0.000134
+[-8.89082949e-05  9.15087667e-05]
+Reject Ho = The population distribution of rule returns has an expected value of zero or less (because p_value is small enough)
+p_value:
+0.0011999999999999789

@@ -1,0 +1,48 @@
+ret1            float64
+ret2            float64
+ret3            float64
+ret4            float64
+ret5            float64
+ret6            float64
+ret7            float64
+ret8            float64
+ret9            float64
+ret10           float64
+ret11           float64
+ret12           float64
+ret13           float64
+ret14           float64
+ret15           float64
+ret16           float64
+ret17           float64
+ret18           float64
+ret19           float64
+ret20           float64
+ret_squared1    float64
+ret_squared2    float64
+ret_squared3    float64
+ret_squared4    float64
+autocorr1       float64
+vratio          float64
+hour              int32
+day               int32
+dtype: object
+Best parameters : {'classifier__penalty': 'l2', 'classifier__C': 0.037926901907322536, 'classifier': LogisticRegression(max_iter=1000, solver='liblinear')}
+Best cross-validation score : 6.80
+Nested CV scores : [0.06888721 0.06915985 0.07208591 0.06840853 0.0672706 ]
+Nested CV mean score : 0.0692 (std 0.0016)
+Non-nested best cross-validation score (optimistic) : 0.0680
+LogisticRegression nested CV scores : [0.05529137 0.06255724 0.03987449 0.07942658 0.06851219]
+LogisticRegression nested CV mean score : 0.0611 (std 0.0132)
+LinearSVC nested CV scores : [0.06913609 0.06008158 0.0467906  0.07770752 0.05981583]
+LinearSVC nested CV mean score : 0.0627 (std 0.0103)
+In-sample: CAGR=0.283384 Sharpe ratio=3.50193 maxDD=-0.0561 maxDDD=568 Calmar ratio=5.05141
+
+Out-of-sample: CAGR=0.242342 Sharpe ratio=2.41081 maxDD=-0.0574227 maxDDD=271 Calmar ratio=4.22032  phi_k_corr=0.14063 phi_k_p_val=3.39785e-05  accuracy_score=0.5485
+
+Ljung-Box test p-value [6.90270651e-29]
+average return 0.001629
+[-0.00291189  0.0029177 ]
+Do not reject Ho = The population distribution of rule returns has an expected value of zero or less (because p_value is not small enough)
+p_value:
+0.13439999999999996
